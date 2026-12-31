@@ -1,8 +1,6 @@
 # Product Manager Interview Questions 2026: 10 Free Practice Questions
 
 > 🗂️ **Free ($0):** [PM Interview Framework Cards, 11 frameworks on quick-reference cards](https://sirjohnnymai.gumroad.com/l/pm-interview-framework-cards-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=product-manager-interview-questions-2026). Leave the price at $0 and enter your email; the cards open in your browser right away. You may get a few follow-up emails and can unsubscribe any time.
->
-> 📥 **Free by email, no checkout:** [PM + TPM Interview Checklists (2 one-page PDFs)](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=vxbox1126&utm_content=product-manager-interview-questions-2026). Instant download, one confirm email, unsubscribe anytime.
 
 Ten practice questions for product manager interviews, picked from the 100-question Valenx Press Product Manager Interview Question Bank. They cover the five areas PM interview loops tend to test: product sense, metrics, execution and prioritization, strategy, and behavioral and leadership. They are a mix of Entry, Mid and Senior levels.
 
